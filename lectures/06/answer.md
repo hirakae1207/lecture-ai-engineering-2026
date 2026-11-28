@@ -9,9 +9,9 @@
 - STEP 3 の [tool call]：fetch_fetch({'url': 'https://modelcontextprotocol.io/'})
 
 - STEP 4 の [tool call]：
-    - [tool call]   aws_aws___search_documentation({'search_phrase': 'Amazon S3 バージョニング 概要'})
-    - [tool call]   aws_aws___search_documentation({'search_phrase': '"Versioning" "Amazon S3" what is versioning', 'topics': ['general']})
-    - [tool call]   glossary_search_glossary({'query': 'S3'})
+    - aws_aws___search_documentation({'search_phrase': 'Amazon S3 バージョニング 概要'})
+    - aws_aws___search_documentation({'search_phrase': '"Versioning" "Amazon S3" what is versioning', 'topics': ['general']})
+    - glossary_search_glossary({'query': 'S3'})
 - 気づき・疑問：AWSのMCPツールを使って、AWSの細かい仕様の部分まで知ることができた。
 
 ## 宿題
